@@ -31,7 +31,7 @@ body {
     margin: 0;
     padding: 0;
 
-    background-image: linear-gradient(rgba(69, 63, 63, 0.443), 60%, var(--layout-color-light-blue-2));   
+    background-image: linear-gradient(rgba(69, 63, 63, 0.443), 30%, var(--layout-color-light-blue-2));   
     min-height: 100vh;
 
     font-family: var(--heading-font);
